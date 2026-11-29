@@ -25,7 +25,7 @@ Label: MMO, **Fantasy Violence**, In-Game Purchases, **Simulated Gambling**, **M
 
 ### Sci-fi
 
-1. <details><summary>PSYCHO-PASS Mandatory Happiness, (<em>I can't find JAP edition</em>)</summary><ul><li>VNDB Info: https://vndb.org/v17099</li><li>Jpn：PSYCHO-PASS サイコパス 選択なき幸福</li></ul></details>
+1. <details><summary>PSYCHO-PASS Mandatory Happiness, (<em>I can't find JAP edition</em>)</summary><ul><li>VNDB Info: https://vndb.org/v17099</li><li>Jpn：PSYCHO-PASS サイコパス 選択なき幸福</li></ul></details> (currently out of plan)
 2. *List Not Completed*...
 
 ### Meta/Self-reference
@@ -34,14 +34,14 @@ Label: MMO, **Fantasy Violence**, In-Game Purchases, **Simulated Gambling**, **M
 
 ## Science
 
-### Computer Sci & Programming
+### Computer Sci & Programming (paused)
 
 1. <details><summary>Turing Complete</summary><ul><li>Chi：图灵完备</li></ul></details>
 2. **Zachtronics** Collection
 3. <details><summary>Human Resource Machine</summary><ul><li>Chi：程序员升职记</li><li>Linked to: 7 Billion Humans</li></ul></details>
 4. 7 Billion Humans
 
-### Psysics (Not Completed)
+### Psysics (paused)
 
 #### Optics
 
@@ -65,13 +65,19 @@ Label: MMO, **Fantasy Violence**, In-Game Purchases, **Simulated Gambling**, **M
 
 Label: Build, Sandbox, 4X, 3X
 
-1. RimWorld *(JUSTBEGIN)*
+1. RimWorld (paused)
 2. Stellaris
 3. Cities: Skylines
+4. 
 
 ## RPG
 
-1. NieR: Automata
+### JRPG
+
+1. NieR: Automata (paused)
+2. Shin Megami Tensei \[Collection] (paused)
+3. Trails in the Sky \[Collection] (paused)
+4. Final Fantasy \[Collection] (paused)
 
 ## Misc
 
@@ -82,7 +88,13 @@ Label: Build, Sandbox, 4X, 3X
 3. The Beginner's Guide
 4. The Stanley Parable (AND: The Stanley Parable Ultra Delxue)
 5. There is No Game: Wrong Dimension (AND: There is No Game)
+6. Pony Island (paused)
+7. Inscryption
 
 ### Art
 
 1. Monument Valley (1/2\[2]/3)
+2. Gorogoa (paused)
+3. Viewfinder (paused)
+4. GRIS (paused)
+5. Baba Is You (paused)
