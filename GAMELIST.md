@@ -51,24 +51,21 @@ Label: MMO, **Fantasy Violence**, In-Game Purchases, **Simulated Gambling**, **M
 
 1. *Mendel Simulator*
 
-## Build
-
-### LEGO Collection
-
-1. LEGO Builders Journey
-
 ## SLA/Cognition
 
 1. Influent
 
-## Strategy
+## ???
 
-Label: Build, Sandbox, 4X, 3X
+Label: Build, Sandbox
 
 1. RimWorld (paused)
 2. Stellaris
-3. Cities: Skylines
-4. 
+3. Cities: Skylines (paused)
+
+### LEGO Collection
+
+1. LEGO Builders Journey (paused)
 
 ## RPG
 
