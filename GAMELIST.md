@@ -1,41 +1,30 @@
-```
-   11       0000       3333      3333
-  1 1      0    0     3    3    3    3
-    1     0      0       33        33 
-    1      0    0     3    3    3    3
-1111111     0000       3333      3333
-```
-
-## Label Explaination
-
-1. Theme-Keyword: ???
-2. GameType-Keyword: ???
-3. NO-GAME other item linked: GAME or NO-GAME item is only merchandise
+# Played Game List
 
 ## VN
 
 ### Fantasy
 
-1. <details><summary>Seedsow Lullaby (Theme-Keyword: Family, Affection, Connective)</summary><ul><li>1041：たねつみの歌</li><li>2052：播种之谣</li></ul></details>
+1. <details><summary>Seedsow Lullaby [1]</summary><ul><li>Jpn：たねつみの歌</li><li>Chi：播种之谣</li></ul></details>
 
 ### Sci-fi
 
-1. ???PSYCHO-PASS Mandatory Happiness (NO-GAME other item linked, Eng-text-only, Jpn-voice-only)
+1. <details><summary>PSYCHO-PASS Mandatory Happiness, (<em>I can't find JAP edition</em>)</summary><ul><li>VNDB Info: https://vndb.org/v17099</li><li>Jpn：PSYCHO-PASS サイコパス 選択なき幸福</li></ul></details>
 2. *List Not Completed*...
 
 ### Meta/Self-reference
 
-1. <details><summary>Doki Doki Literature Club! (Eng-text-only, Linked: Doki Doki Literature Club Plus! (Multi-language), No-Voice)</summary><ul><li>1041：ドキドキ文芸部!</li><li>2052：心跳文学部!</li></ul></details>
+1. <details><summary>Doki Doki Literature Club! (eng text only, AND: Doki Doki Literature Club Plus! (multi language text), No-Voice)</summary><ul><li>Jpn：ドキドキ文芸部!</li><li>Chi：心跳文学部!</li></ul></details>
 
 ## Science
 
 ### Computer Sci & Programming
 
-1. <details><summary>Turing Complete</summary><ul><li>2052：图灵完备</li></ul></details>
-2. \***Zachtronics** Collection
-3. <details><summary>Human Resource Machine</summary><ul><li>2052：程序员升职记</li></ul></details>
+1. <details><summary>Turing Complete</summary><ul><li>Chi：图灵完备</li></ul></details>
+2. **Zachtronics** Collection
+3. <details><summary>Human Resource Machine</summary><ul><li>Chi：程序员升职记</li><li>Linked to: 7 Billion Humans</li></ul></details>
+4. 7 Billion Humans
 
-### Psysics
+### Psysics (Not Completed)
 
 #### Optics
 
@@ -43,14 +32,13 @@
 
 ### Biology
 
-1. Mendel Simulator
+1. *Mendel Simulator*
 
 ## Build
 
 ### LEGO Collection
 
 1. LEGO Builders Journey
-2. LEGO Skylines (SOON)
 
 ## SLA/Cognition
 
@@ -60,26 +48,24 @@
 
 Keyword: Build, Sandbox, 4X, 3X
 
-1. RimWorld
-2. Stellaris (Paradox)
-3. Europa Universalis *Collection*
-4. Victoria *Collection*
-5. Cities Skylines *Collection*
+1. RimWorld *(JUSTBEGIN)*
+2. Stellaris
+3. Cities: Skylines
 
 ## RPG
 
-1. NieR Automata (GameType-Keyword: Story-rich, JRPG, Meta, Sci-fi, NO-GAME other item linked)
+1. NieR: Automata
 
 ## Misc Video Game
 
 ### Meta/Self-reference
 
-1. OneShot (Linked: OneShot World Machine Edition)
+1. OneShot (AND: OneShot World Machine Edition)
 2. Superliminal
-3. **The Beginner's Guide**
-4. The Stanley Parable (Linked: The Stanley Parable Ultra Delxue)
-5. There is No Game: Wrong Dimension (Linked: There is No Game)
+3. The Beginner's Guide
+4. The Stanley Parable (AND: The Stanley Parable Ultra Delxue)
+5. There is No Game: Wrong Dimension (AND: There is No Game)
 
 ### Art
 
-1. Monument Valley (1/2/3, Keyword: Geometry, Art, non-Euclidean)
+1. Monument Valley (1/2\[2]/3)
