@@ -1,5 +1,22 @@
 # Played Game List
 
+## ???
+
+Label Refer to: https://www.esrb.org/ratings-guide/
+
+Label: MMO, **Fantasy Violence**, In-Game Purchases, **Simulated Gambling**, **Mild Suggestive Themes**
+
+### MiHoYo/HoYoVerse
+
+1. <details><summary>Genshin Impact</summary><ul><li>Chi：原神</li></ul></details>
+2. <details><summary>Zenless Zone Zero</summary><ul><li>Chi：绝区零</li></ul></details>
+3. <details><summary>Honkai: Star Rail</summary><ul><li>Chi：崩坏：星穹铁道</li></ul></details>
+4. <details><summary>Honkai Impact 3rd</summary><ul><li>Chi：崩坏3</li></ul></details>
+
+## \*Music
+
+1. \*Dancing Line \[COLLECTION]
+
 ## VN
 
 ### Fantasy
@@ -46,7 +63,7 @@
 
 ## Strategy
 
-Keyword: Build, Sandbox, 4X, 3X
+Label: Build, Sandbox, 4X, 3X
 
 1. RimWorld *(JUSTBEGIN)*
 2. Stellaris
@@ -56,7 +73,7 @@ Keyword: Build, Sandbox, 4X, 3X
 
 1. NieR: Automata
 
-## Misc Video Game
+## Misc
 
 ### Meta/Self-reference
 
