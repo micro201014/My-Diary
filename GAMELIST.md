@@ -8,10 +8,10 @@ Label: MMO, **Fantasy Violence**, In-Game Purchases, **Simulated Gambling**, **M
 
 ### MiHoYo/HoYoVerse
 
-1. <details><summary>Genshin Impact [30 days+]</summary><ul><li>Chi：原神</li></ul></details>
-2. <details><summary>Zenless Zone Zero [5 days+]</summary><ul><li>Chi：绝区零</li></ul></details>
-3. <details><summary>Honkai: Star Rail</summary><ul><li>Chi：崩坏：星穹铁道</li></ul></details>
-4. <details><summary>Honkai Impact 3rd</summary><ul><li>Chi：崩坏3</li></ul></details>
+1. <details><summary>Genshin Impact [30 days+] (ended)</summary><ul><li>Chi：原神</li></ul></details>
+2. <details><summary>Zenless Zone Zero [5 days+] (ended)</summary><ul><li>Chi：绝区零</li></ul></details>
+3. <details><summary>Honkai: Star Rail (ended)</summary><ul><li>Chi：崩坏：星穹铁道</li></ul></details>
+4. <details><summary>Honkai Impact 3rd (ended)</summary><ul><li>Chi：崩坏3</li></ul></details>
 
 ## \*Music
 
@@ -37,7 +37,7 @@ Label: MMO, **Fantasy Violence**, In-Game Purchases, **Simulated Gambling**, **M
 ### Computer Sci & Programming (paused)
 
 1. <details><summary>Turing Complete</summary><ul><li>Chi：图灵完备</li></ul></details>
-2. **Zachtronics** Collection
+2. **Zachtronics** Collection (paused)
 3. <details><summary>Human Resource Machine</summary><ul><li>Chi：程序员升职记</li><li>Linked to: 7 Billion Humans</li></ul></details>
 4. 7 Billion Humans
 
@@ -66,6 +66,7 @@ Label: Build, Sandbox
 ### LEGO Collection
 
 1. LEGO Builders Journey (paused)
+2. ???
 
 ## RPG
 
@@ -80,9 +81,9 @@ Label: Build, Sandbox
 
 ### Meta/Self-reference
 
-1. OneShot (AND: OneShot World Machine Edition)
+1. OneShot (AND: OneShot World Machine Edition) (paused)
 2. Superliminal
-3. The Beginner's Guide
+3. The Beginner's Guide (paused)
 4. The Stanley Parable (AND: The Stanley Parable Ultra Delxue)
 5. There is No Game: Wrong Dimension (AND: There is No Game)
 6. Pony Island (paused)
@@ -95,3 +96,9 @@ Label: Build, Sandbox
 3. Viewfinder (paused)
 4. GRIS (paused)
 5. Baba Is You (paused)
+6. OPUS COLLECTION (OPUS - Collector's Edition, OPUS Prism Peak \[2026]) (\*paused)
+
+### Publisher: Annapurna Interactive
+1. Stray (paused)
+2. Donut County \[3+]
+3. ???
