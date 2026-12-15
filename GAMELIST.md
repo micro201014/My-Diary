@@ -8,8 +8,8 @@ Label: MMO, **Fantasy Violence**, In-Game Purchases, **Simulated Gambling**, **M
 
 ### MiHoYo/HoYoVerse
 
-1. <details><summary>Genshin Impact [30 days+] (ended)</summary><ul><li>Chi：原神</li></ul></details>
-2. <details><summary>Zenless Zone Zero [5 days+] (ended)</summary><ul><li>Chi：绝区零</li></ul></details>
+1. <details><summary>Genshin Impact [50 days+] (ended)</summary><ul><li>Chi：原神</li></ul></details>
+2. <details><summary>Zenless Zone Zero [10 days+] (ended)</summary><ul><li>Chi：绝区零</li></ul></details>
 3. <details><summary>Honkai: Star Rail (ended)</summary><ul><li>Chi：崩坏：星穹铁道</li></ul></details>
 4. <details><summary>Honkai Impact 3rd (ended)</summary><ul><li>Chi：崩坏3</li></ul></details>
 
