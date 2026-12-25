@@ -1,3 +1,7 @@
+<img width="1395" height="297" alt="image" src="https://github.com/user-attachments/assets/003663de-1375-4ab9-b074-a03c696ae67f" />
+
+
+
 # Played Game List
 
 ## ???
