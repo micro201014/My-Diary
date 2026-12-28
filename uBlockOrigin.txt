@@ -1,0 +1,112 @@
+! 2026年9月19日 https://www.zhihu.com
+
+
+! 2026年9月29日 https://mc.kurogames.com
+||usercenter.kurogames.com/pro/h5_sdk/index.html$subdocument
+||aki-gm-resources-back.aki-game.com/pv/cg/login.webp$image
+||mc.kurogames.com/cloud/assets/start-button-dc690ecc.webp$image
+||mc.kurogames.com/cloud/assets/start-button-dc690ecc.webp$image
+||mc.kurogames.com/cloud/assets/home-yunmingchao-eac7481a.webp$image
+||mc.kurogames.com/cloud/assets/nav-bar-65ff5eec.webp$image
+||mc.kurogames.com/cloud/assets/start-button-dc690ecc.webp$image
+||mc.kurogames.com/cloud/assets/modal-bg-small-5a398e61.webp$image
+||mc.kurogames.com/cloud/assets/btn-bg-black-27700f95.svg$image
+||aki-gm-resources-back-huoshan.aki-game.com/pv/cg/login.webp$image
+||mc.kurogames.com/cloud/assets/default-pv-47cadef1.webp$image
+mc.kurogames.com##.global-loading
+mc.kurogames.com##.home
+||mc.kurogames.com/cloud/assets/bg-3c51b704.webp$image
+||mc.kurogames.com/cloud/assets/bg-3c51b704.webp$image
+mc.kurogames.com##.download-content
+||mc.kurogames.com/cloud/assets/modal-bg-small-5a398e61.webp$image
+||mc.kurogames.com/cloud/assets/btn-bg-black-27700f95.svg$image
+mc.kurogames.com##.flex-center.download
+||mc.kurogames.com/cloud/assets/bg-3c51b704.webp$image
+||mc.kurogames.com/cloud/assets/bg-3c51b704.webp$image
+
+! 2026年9月29日 https://zzz.mihoyo.com
+||webstatic.mihoyo.com/common/clgm-web-app/zzz-promotion/img/maintitle_texture.5d8eaa71.png$image
+||cloudgame-webstatic.mihoyo.com/clgm-admin-static/2026/09/08/825f527f700e4fee8cc30d54a7cb47f8_80230425768279703.png?x-oss-process=image/resize,h_844$image
+||webstatic.mihoyo.com/common/clgm-web-app/zzz-promotion/img/maintitle_texture.5d8eaa71.png$image
+||webstatic.mihoyo.com/common/clgm-web-app/zzz-promotion/img/maintitle_texture.5d8eaa71.png$image
+
+! 2026年9月29日 https://www.douyin.com
+||lf-douyin-pc-web.douyinstatic.com/obj/douyin-pc-web/ies/douyin_web/media/blackBg.4a5aa435941eed50.png$image
+www.douyin.com##.Iv63euHe
+
+! 2026年9月29日 https://www.zhihu.com
+||static.zhihu.com/heifetz/assets/sign_bg.47eec442.png$image
+||static.zhihu.com/heifetz/assets/sign_bg.47eec442.png$image
+||static.zhihu.com/heifetz/assets/sign_bg.47eec442.png$image
+
+! 2026年10月2日 https://www.youtube.com
+
+! 2026年10月2日 https://www.douyin.com
+www.douyin.com##._bpJj4nI
+
+
+! 2026年10月5日 https://store.steampowered.com
+||shared.fastly.steamstatic.com/store_item_assets/steam/clusters/seasonalsales/586fc7dd791c9d03aef33ecf/f33f04a3a01a58a35b2659dab2b6b7fc739c0dca/page_bg_english.webp?t=1790803106$image
+||shared.fastly.steamstatic.com/store_item_assets/steam/clusters/seasonalsales/586fc7dd791c9d03aef33ecf/f33f04a3a01a58a35b2659dab2b6b7fc739c0dca/page_bg_english.webp?t=1790803106$image
+
+! 2026年10月6日 https://www.zhihu.com
+www.zhihu.com##.Topstory
+www.zhihu.com##.SearchBar-tool > div > .Popover
+
+! Bing 搜索结果域名过滤
+www.bing.com##.b_algo:has(a[href*="csdn.net"])
+www.bing.com##.b_algo:has(a[href*="zhihu.com"])
+www.bing.com##.b_algo:has(a[href*="baidu.com"])
+www.bing.com##.b_algo:has(a[href*="cnblogs.com"])
+www.bing.com##.b_algo:has(a[href*="juejin.cn"])
+
+! 2026年12月3日 https://bsky.app
+bsky.app###root > div:nth-child(1) > div > div > main > div.css-g5y9jx.r-13awgt0 > div:nth-child(5) > div > div > div:nth-child(2) > div > div:nth-child(4) > div > div:nth-child(1) > div > div:nth-child(2) > div
+bsky.app###root > div:nth-child(1) > div > div > main > div.css-g5y9jx.r-13awgt0 > div:nth-child(5) > div > div > div:nth-child(2) > div > div:nth-child(4) > div > div:nth-child(1) > div > div:nth-child(2) > div
+
+! 2026年12月3日 chrome-extension://fkgkibajhfbepljeaefdnfnegdcjomkh
+fkgkibajhfbepljeaefdnfnegdcjomkh## #root > div:nth-child(1) > div > div > main > div.css-g5y9jx.r-13awgt0 > div:nth-child(5) > div > div > div:nth-child(2) > div > div:nth-child(6) > div > div:nth-child(1) > div > div:nth-child(2) > div
+
+! 2026年12月3日 https://forum.freemdict.com
+
+! 2026年12月22日 https://z-lib.sk
+z-lib.sk##.books-mosaic > .ready
+z-lib.sk##.desktop-banner-container
+z-lib.sk###messageBlock
+z-lib.sk###footer
+z-lib.sk##.recommendations
+
+! 2026年12月23日 https://cn.bing.com
+cn.bing.com###tobPrompt
+cn.bing.com###sa_pn_block
+cn.bing.com###sb_form_c > div > span
+cn.bing.com###scroll_cont
+
+! 2026年12月23日 https://www.7sefun.top
+||img.meituan.net/content/3fc6d042b91c8c3831cd8486d963f09d428023.gif$image
+www.7sefun.top##div.chat:nth-of-type(1)
+www.7sefun.top##.main-blogs
+www.7sefun.top##.main-container
+
+! 2026年12月23日 https://dm84.top
+dm84.top##.tab_content
+
+! 2026年12月23日 https://www.lmm21.com
+www.lmm21.com###site-content > div.container > section.py-3.pb-e-lg-40 > div.jable-carousel
+www.lmm21.com###site-content > div.container > section:nth-child(2)
+www.lmm21.com###site-content > div > div > div.col.right-sidebar > div
+
+! 2026年12月24日 https://cn.bing.com
+cn.bing.com###b_results > li.b_ans.b_top.b_topborder
+
+! 2026年12月24日 https://ani.girigirilove.com
+ani.girigirilove.com##.watch-page.page-stack > .space-y-3
+
+! 2026年12月26日 https://www.bing.com
+www.bing.com##.moduleCont
+
+! 2026年12月28日 https://www.bing.com
+www.bing.com###tobPrompt
+www.bing.com###sb_form_c > div > span
+www.bing.com###sa_pn_block
+
